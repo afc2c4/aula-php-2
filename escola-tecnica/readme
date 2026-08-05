@@ -1,0 +1,6 @@
+Secretaria
+- pagina inicial
+ - consultar curso pela uRL
+
+
+Requisicao HTTP -> PHP -> Resposta HTTP
